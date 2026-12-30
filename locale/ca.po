@@ -93,3 +93,7 @@ msgstr "Pendent"
 msgctxt "selection:purchase.purchase,approval_state:"
 msgid "Rejected"
 msgstr "Rebutjada"
+
+msgctxt "view:purchase.purchase:"
+msgid "Approval Request"
+msgstr "Sol·licitud d'aprovació"
